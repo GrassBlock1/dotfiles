@@ -1,0 +1,13 @@
+max-history=25
+sort=-priority
+sort=-time
+
+font=sans 10
+background-color=#284C566A
+border-radius=10
+default-timeout=5000
+
+on-notify=exec paplay /usr/share/sounds/freedesktop/stereo/message.oga
+
+[mode=do-not-disturb]
+invisible=1
