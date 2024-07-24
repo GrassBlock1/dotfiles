@@ -6,6 +6,9 @@ Best way to start off is install KDE first and make changes.
 
 These dotfiles are managed by [chezmoi](https://www.chezmoi.io/).
 
+> [!WARNING]
+> since I'm starting to use kde plasma (again) so the updates to hyprland part would be slower, but other parts will be updated normally.
+
 # Quickstart
 1. install chezmoi
 check [Install - chezmoi](https://www.chezmoi.io/install)
@@ -41,6 +44,7 @@ chezmoi init https://codeberg.org/grassblock/hyprdots.git && chezmoi merge $FILE
 
 # Themes
 - Nordic (gtk2/3)
+- gradience nord (gtk4 & libadwaita)
 - Utterly-Nord (qt)
 - papirus-dark (icon)
 - Nordzy-cursors (cursors)
