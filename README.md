@@ -7,7 +7,10 @@ Best way to start off is install KDE first and make changes.
 These dotfiles are managed by [chezmoi](https://www.chezmoi.io/).
 
 > [!WARNING]
-> since I'm starting to use kde plasma (again) so the updates to hyprland part would be slower, but other parts will be updated normally.
+> Since I'm starting to use kde plasma (again) so the updates to hyprland part would be slower, but other parts will be updated normally.
+
+> [!WARNING]
+> You may need to migrate existing configuration to `XDG` base folders, see [XDG Base Directory - ArchWiki](https://wiki.archlinux.org//title/XDG_Base_Directory) for details. To check whether to migrate, use [xdg-ninja](https://github.com/b3nj5m1n/xdg-ninja).
 
 # Quickstart
 1. install chezmoi
@@ -47,4 +50,4 @@ chezmoi init https://codeberg.org/grassblock/hyprdots.git && chezmoi merge $FILE
 - gradience nord (gtk4 & libadwaita)
 - Utterly-Nord (qt)
 - papirus-dark (icon)
-- Nordzy-cursors (cursors)
+- ~~Nordzy-cursors~~ Bibata-Modern-Ice (cursors)
