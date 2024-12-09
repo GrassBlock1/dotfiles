@@ -44,6 +44,7 @@ chezmoi init https://codeberg.org/grassblock/hyprdots.git && chezmoi merge $FILE
 - udiskie
 - networkmanager_dmenu
 - gradience-git
+- darkman
 
 # Themes
 - Nordic (gtk2/3)
