@@ -6,6 +6,9 @@ Best way to start off is install KDE first and make changes.
 
 These dotfiles are managed by [chezmoi](https://www.chezmoi.io/).
 
+> [!IMPORTANT]
+> This repo will be moved to https://git.envs.net/gb/hyprdots. The original one is still available, but it will receive updates less frequently.
+
 > [!WARNING]
 > Since I'm starting to use kde plasma (again) so the updates to hyprland part would be slower, but other parts will be updated normally.
 
@@ -23,11 +26,11 @@ pacman -S chezmoi
 2. apply dotfiles
 simply overwrite:
 ```shell
-chezmoi init https://codeberg.org/grassblock/hyprdots.git && chezmoi apply -v
+chezmoi init https://git.envs.net/gb/hyprdots.git && chezmoi apply -v
 ```
 merge maually:
 ```shell
-chezmoi init https://codeberg.org/grassblock/hyprdots.git && chezmoi merge $FILE
+chezmoi init https://git.envs.net/gb/hyprdots.git && chezmoi merge $FILE
 ```
 
 # Dependencies
@@ -47,8 +50,8 @@ chezmoi init https://codeberg.org/grassblock/hyprdots.git && chezmoi merge $FILE
 - darkman
 
 # Themes
-- Nordic (gtk2/3)
+- Graphite Nord (Light) | Nordic (Dark) (gtk2/3)
 - gradience nord (gtk4 & libadwaita)
 - Utterly-Nord (qt)
-- papirus-dark (icon)
+- papirus (icon)
 - ~~Nordzy-cursors~~ Bibata-Modern-Ice (cursors)
