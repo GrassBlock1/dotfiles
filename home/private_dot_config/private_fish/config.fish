@@ -1,5 +1,12 @@
 if status is-interactive
     # Commands to run in interactive sessions can go here
+
+    # set theme
+    if string match -q -- light (darkman get)
+      yes | fish_config theme save "ayu Light"
+    else
+      yes | fish_config theme save "Nord"
+    end
 end
 
 # zellij init for alacritty
