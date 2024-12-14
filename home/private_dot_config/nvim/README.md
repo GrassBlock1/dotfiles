@@ -9,3 +9,5 @@ This includes:
 - Github Copilot & wakatime plugin
 - LSP config for web dev
 
+# Usage
+Simply clone this path and start "nvim".
