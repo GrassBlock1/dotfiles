@@ -1,3 +1,7 @@
-# Example_config
+# NvChad config
 
-This can be used as an example custom config for NvChad, this branch is a minimal one. Do check the feature_full branch if you need all the ease in your config.
+This can be used as an custom config for NvChad v2.0 branch, this branch is a minimal one. This includes:
+- Auto Dark theme (may not working)
+- NvDash start by default
+- Github Copilot & wakatime plugin
+- lsp config for web dev
