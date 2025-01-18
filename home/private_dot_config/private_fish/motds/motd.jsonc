@@ -1,8 +1,20 @@
 {
     "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
     "logo": {
-        "type": "auto",
-        "source": "/home/grassblock/Pictures/1017124-new.png",
+        "type": "file",
+        "source": "~/.config/fish/motds/aperture-small",
+        // original: https://github.com/fastfetch-cli/fastfetch/blob/dev/src/logo/ascii/aperture.txt
+        // resized using script https://codegolf.stackexchange.com/a/241446
+        "padding": {
+            "top": 0,
+            "left": 1
+        },
+        "color": {
+            "1": "blue",
+            "2": "blue",
+            "3": "blue",
+            "8": "blue"
+        },
         "height": 6
     },
     "display": {
