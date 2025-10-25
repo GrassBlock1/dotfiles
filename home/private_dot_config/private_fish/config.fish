@@ -14,11 +14,14 @@ if status is-interactive
     #starship init fish | source
 
     # set theme
-    if string match -q -- light (darkman get)
+    if string match -q -- light (get-current-color-mode)
       fish_config theme choose "Nord Light"
     else
       fish_config theme choose "Nord"
     end
+
+    #thefuck --alias | source
+    pay-respects fish | source
 end
 
 # greeting

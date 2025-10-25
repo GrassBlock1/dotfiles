@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+string=`gsettings get org.gnome.desktop.interface color-scheme | tr -d "'"`
+substring_to_remove="prefer-"
+result="${string//${substring_to_remove}/}"
+echo "$result"
